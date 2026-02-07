@@ -1,16 +1,12 @@
-## Hi there 👋
+# 🤖 MH17Az | Robotics & AI Engineer
 
-<!--
-**MH17Az/MH17Az** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🖥️ About me
+| Feature | Data |
+| :--- | :--- |
+| **Specialization** | Mechatronics and Robotics engineering |
+| **University** | Baku Engineering University |
+| **Location** | Khirdalan , Azerbaijan |
+###
+---
+<p align="left"> 
+<a href="https://www.linkedin.com/in/mhuseynli10/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a> 
