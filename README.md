@@ -1,4 +1,4 @@
-# 🤖 MH17Az | Robotics & AI Engineer
+# 🤖 Məhəmməd Hüseynli | Robotics & AI Engineer
 
 ### 🖥️ About me
 | Feature | Data |
