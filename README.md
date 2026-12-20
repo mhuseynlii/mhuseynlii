@@ -1,16 +1,19 @@
-# 🤖 Məhəmməd Hüseynli | Robotics & AI Engineer
+<div align="center">
 
-### 🖥️ About me
-| Feature | Data |
-| :--- | :--- |
-| **Specialization** | Mechatronics and Robotics engineering |
-| **University** | Baku Engineering University |
-| **Location** | Khirdalan , Azerbaijan |
-###
+# Məhəmməd Hüseynli
+
+**Mechatronics & Robotics Student (3rd Year) · Robotics & Aİ Engineer**
+
+Baku Engineering University · Khirdalan, Azerbaijan  
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mhuseynli/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhuseynli569@gmail.com)
+
+</div>
+
+
 ---
-
-
-### 🛠️ Tech Stack
+<div align="center">
 
 **AI, Computer Vision & Programming**
 
@@ -30,11 +33,8 @@
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+</div>
 
 ---
-
-### 🔗 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mhuseynli/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mhuseynli569@gmail.com)
