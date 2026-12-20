@@ -25,7 +25,7 @@
 **Robotics, UAV Simulation & Tools**
 
 ![PX4 Autopilot](https://img.shields.io/badge/PX4_Autopilot-2B2B2B?style=for-the-badge)
-![Gazebo](https://img.shields.io/badge/Gazebo_Harmonic-F58113?style=for-the-badge)
+![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge)
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge)
